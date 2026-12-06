@@ -91,7 +91,7 @@
 
 #bigline{
     color: #D8C3A5;
-    font-size:70px;
+    font-size: 70px;
     margin: 5px 0;
     font-family: "poppins",sans-serif;
     font-weight: bold;
@@ -125,7 +125,8 @@ nav {
 
 body{
     margin: 0;
-    background-image: url("../images/bg.jpg");
+    background-color: #F5F0E6;
+    /* background-image: url("../images/bg.jpg"); */
     background-size: 40% auto;
     background-attachment: fixed;
     
@@ -151,7 +152,7 @@ body{
 #newArrivals {
     margin-top: 0 auto;
     gap: 25px;
-    padding: 60px 8%;
+    padding: 0px 8%;
 }
 
 .grid {
@@ -161,6 +162,24 @@ body{
     justify-content: center;
 }
 
+.gridS {
+    display: grid;
+    grid-template-columns: repeat(1, 400px);
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 50px;
+}
+
+.sizeCard{
+    overflow: hidden;
+    object-fit: contain;
+    box-sizing: border-box;
+}
+
+.mainp {
+    border-radius: 3%;
+    width: 400px;
+}
 .prodcard{
     background-color: #D8C3A5;
     border-radius: 12px;
@@ -235,19 +254,17 @@ main section {
     border-top-right-radius: 100%;
     border-bottom-right-radius: 20%;
 }
-
-#sandS {
-    display: flex;
-    gap: 100px;
-    margin: 0 10%;
+#about {
     justify-content: center;
 }
-
 #aboutsec {
-    margin: 30px 100px;
+    margin: 30px auto;
     text-indent: 50px;
     color: #70513D;
     text-align: justify;
+    width: 80%;
+    max-width: 1100px;
+    line-height: 1.5;
 }
 
 
@@ -277,4 +294,13 @@ footer p{
     display: flex;
     justify-content: center;
     padding: 10px 0px;
+}
+
+.link{
+    color: #70513D;
+    text-decoration: none;
+}
+
+.link:hover {
+    text-decoration: underline;
 }
