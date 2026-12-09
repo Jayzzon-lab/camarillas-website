@@ -49,6 +49,24 @@ body{
     transform: scale(1.2);
 }
 
+#banner{
+    position: relative;
+    background-image: url("../images/prod\ banner.png");
+    background-size: 100% auto;
+    background-position: top;
+    background-repeat: no-repeat;
+    height: auto;
+    aspect-ratio: 2048/506;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 10%px;
+    margin-top: 55px;
+    padding-top: 10%px;
+}
+
 nav {
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
