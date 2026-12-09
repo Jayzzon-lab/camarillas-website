@@ -170,6 +170,14 @@ body{
     padding-bottom: 50px;
 }
 
+.gridSs {
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 50px;
+}
+
 .sizeCard{
     /* overflow: hidden;
     object-fit: contain; */
