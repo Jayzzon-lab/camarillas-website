@@ -125,8 +125,8 @@ nav {
 
 body{
     margin: 0;
-    background-color: #F5F0E6;
-    /* background-image: url("../images/bg.jpg"); */
+    /* background-color: #F5F0E6; */
+    background-image: url("../images/bg.jpg");
     background-size: 40% auto;
     background-attachment: fixed;
     
@@ -171,14 +171,27 @@ body{
 }
 
 .sizeCard{
-    overflow: hidden;
-    object-fit: contain;
+    /* overflow: hidden;
+    object-fit: contain; */
     box-sizing: border-box;
+    background-color: #D8C3A5;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #A68F78;
 }
+
+    /* box-sizing: border-box;
+    background-color: #D8C3A5;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #A68F78; */
 
 .mainp {
     border-radius: 3%;
-    width: 400px;
+    width: 100%;
+    display: block;
 }
 .prodcard{
     background-color: #D8C3A5;
@@ -192,6 +205,12 @@ body{
     transform: translateY(-6px);
     box-shadow: 0 8px 18px rgba(48, 37, 31, 0.15);
 }
+
+.sizeCard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(48, 37, 31, 0.15);
+}
+
 
 .product-info {
     padding: 18px;
